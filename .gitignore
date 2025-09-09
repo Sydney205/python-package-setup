@@ -1,0 +1,54 @@
+# --------------------
+# Python Packaging
+# --------------------
+dist/
+build/
+*.egg-info/
+
+# --------------------
+# Python Bytecode
+# --------------------
+__pycache__/
+*.py[cod]
+
+# --------------------
+# Virtual Environments
+# --------------------
+venv/
+.env/
+.venv/
+env/
+
+# --------------------
+# Testing & Coverage
+# --------------------
+.coverage
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+
+# --------------------
+# IDE & Editor Settings
+# --------------------
+.vscode/
+.idea/
+*.lxsession
+
+# --------------------
+# OS-specific Files
+# --------------------
+.DS_Store
+Thumbs.db
+
+# --------------------
+# Environment & Secrets
+# --------------------
+*.env
+*.env.local
+
+# --------------------
+# Optional for Jupyter & PEP 582
+# --------------------
+.ipynb_checkpoints/
+__pypackages__/
