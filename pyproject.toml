@@ -4,10 +4,15 @@ requires = ["setuptools", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "Pypack"
+name = "pypkg"
 version = "0.1.0"
 description = "A simple python package setup tool"
 authors = [
     { name="Sydney205", email="diekechi@gmail.com" }
 ]
+readme = "README.md"
+license = { text = "MIT" }
 dependencies = []
+
+[project.scripts]
+pypkg = "pypkg:create_python_package"
