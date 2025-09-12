@@ -88,15 +88,15 @@ authors = [
     {{ name="{author_name}", email="{author_email}" }}
 ]
 readme = "README.md"
-license = { file = "LICENSE" }
+license = {{ file = "LICENSE" }}
 dependencies = []
-""")
+        """)
 
     with open(f'{name}/.gitignore', 'w') as f:
         f.write(gitignore_content)
 
     with open(f'{name}/{name}/__init__.py', 'w') as f:
-        f.write(f"version = \"{version}\" ")
+        f.write(f"__version__ = \"{version}\" ")
 
     with open(f'{name}/README.md', 'w') as f:
         f.write(f"# {name} \n{desc}")
